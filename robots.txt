@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://omarmo46-max.github.io/bakri-concrete-cutting/sitemap.xml
+Sitemap: https://omarmo46-max.github.io/bakri/sitemap.xml
